@@ -1,6 +1,8 @@
 """
 Вспомогательная функция проверки совпадения ключей (полей) в словарях
 """
+
+
 def check_fields(dict1, dict2):
     """Check all fields of dict1 is in dict2
 

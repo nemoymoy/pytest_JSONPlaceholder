@@ -1,16 +1,18 @@
 import pytest
 import requests
 
+
 @pytest.fixture(scope="class")
 def api_session():
     """
-        Фикстура для создания и закрытия сессии requests.Session.
-        Используется на уровне класса для оптимизации запросов.
-        """
+    Фикстура для создания и закрытия сессии requests.Session.
+    Используется на уровне класса для оптимизации запросов.
+    """
     session = requests.Session()
     session.base_url = "https://jsonplaceholder.typicode.com"
     yield session
     session.close()
+
 
 """
 Аналогично работает:
@@ -23,4 +25,3 @@ def api_session():
     yield session
     session.close()
 """
-

@@ -38,12 +38,12 @@ pytest tests/test_posts_api.py::TestPosts::test_get_post -v
 
 - `tests/` — директория с тестами:
   - `__init__.py` — инициализация пакета тестов;
-  - `test_posts_api.py` — тесты для эндпоинта `/posts`;
   - `conftest.py` — фикстуры и настройки для тестов;
-  - `add_foo.py` — дополнительные функции.
-- `requirements.txt` — зависимости проекта;
+  - `test_posts_api.py` — тесты для эндпоинта `/posts`;
+- `.gitignore` — файлы, игнорируемые Git; 
+- `add_foo.py` — дополнительные функции;
 - `README.md` — текущая документация;
-- `.gitignore` — файлы, игнорируемые Git.
+- `requirements.txt` — зависимости проекта.
 
 ## Назначение файлов
 
